@@ -29,8 +29,47 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Railway
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is configured for deployment on Railway. See [RAILWAY.md](./RAILWAY.md) for detailed deployment instructions.
+
+Quick steps:
+1. Create a Railway project and connect your GitHub repo
+2. Set environment variables (`NEXT_PUBLIC_API_URL` pointing to your backend)
+3. Deploy!
+
+Railway will automatically:
+- Install dependencies
+- Build the Next.js application
+- Start the production server
+
+### Other Platforms
+
+The application can be deployed to any platform that supports Next.js:
+
+1. Set `NEXT_PUBLIC_API_URL` environment variable to your backend API URL
+2. Run `npm ci && npm run build`
+3. Start with `npm run start`
+
+### Environment Variables
+
+Create a `.env.local` file for local development:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:3001
+```
+
+For production, set:
+- `NEXT_PUBLIC_API_URL` - Your backend API URL (e.g., `https://api.toptools.dev`)
+- `NODE_ENV=production` - Set automatically on most platforms
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!

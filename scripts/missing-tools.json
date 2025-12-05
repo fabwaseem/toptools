@@ -1,0 +1,1103 @@
+{
+  "total": 261,
+  "implemented": 137,
+  "missing": 124,
+  "missingTools": [
+    {
+      "id": "image-background-remover",
+      "name": "Background Remover",
+      "href": "/tools/image/background-remover",
+      "category": "image",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\image\\background-remover\\page.tsx"
+    },
+    {
+      "id": "pdf-to-word",
+      "name": "PDF to Word",
+      "href": "/tools/pdf/to-word",
+      "category": "pdf",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\pdf\\to-word\\page.tsx"
+    },
+    {
+      "id": "word-to-pdf",
+      "name": "Word to PDF",
+      "href": "/tools/pdf/from-word",
+      "category": "pdf",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\pdf\\from-word\\page.tsx"
+    },
+    {
+      "id": "html-to-pdf",
+      "name": "HTML to PDF",
+      "href": "/tools/pdf/from-html",
+      "category": "pdf",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\pdf\\from-html\\page.tsx"
+    },
+    {
+      "id": "invisible-text",
+      "name": "Invisible Text Generator",
+      "href": "/tools/text/invisible",
+      "category": "text",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\text\\invisible\\page.tsx"
+    },
+    {
+      "id": "fancy-text",
+      "name": "Fancy Text Generator",
+      "href": "/tools/text/fancy",
+      "category": "text",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\text\\fancy\\page.tsx"
+    },
+    {
+      "id": "text-to-speech",
+      "name": "Text to Speech",
+      "href": "/tools/text/to-speech",
+      "category": "audio",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\text\\to-speech\\page.tsx"
+    },
+    {
+      "id": "code-beautifier",
+      "name": "Code Beautifier",
+      "href": "/tools/dev/beautifier",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\beautifier\\page.tsx"
+    },
+    {
+      "id": "cron-parser",
+      "name": "Cron Expression Parser",
+      "href": "/tools/dev/cron-parser",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\cron-parser\\page.tsx"
+    },
+    {
+      "id": "xml-formatter",
+      "name": "XML Formatter",
+      "href": "/tools/dev/xml-formatter",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\xml-formatter\\page.tsx"
+    },
+    {
+      "id": "yaml-json",
+      "name": "YAML ↔ JSON Converter",
+      "href": "/tools/dev/yaml-json",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\yaml-json\\page.tsx"
+    },
+    {
+      "id": "json-csv",
+      "name": "JSON ↔ CSV Converter",
+      "href": "/tools/dev/json-csv",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\json-csv\\page.tsx"
+    },
+    {
+      "id": "markdown-to-html",
+      "name": "Markdown to HTML",
+      "href": "/tools/dev/markdown-to-html",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\markdown-to-html\\page.tsx"
+    },
+    {
+      "id": "html-to-markdown",
+      "name": "HTML to Markdown",
+      "href": "/tools/dev/html-to-markdown",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\html-to-markdown\\page.tsx"
+    },
+    {
+      "id": "css-generator",
+      "name": "CSS Generator",
+      "href": "/tools/dev/css-generator",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\css-generator\\page.tsx"
+    },
+    {
+      "id": "diff-checker",
+      "name": "Code Diff Checker",
+      "href": "/tools/dev/diff-checker",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\diff-checker\\page.tsx"
+    },
+    {
+      "id": "json-path-finder",
+      "name": "JSON Path Finder",
+      "href": "/tools/dev/json-path-finder",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\json-path-finder\\page.tsx"
+    },
+    {
+      "id": "escape-unescape",
+      "name": "Escape/Unescape",
+      "href": "/tools/dev/escape-unescape",
+      "category": "developer",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\dev\\escape-unescape\\page.tsx"
+    },
+    {
+      "id": "hash-identifier",
+      "name": "Hash Identifier",
+      "href": "/tools/security/hash-identifier",
+      "category": "security",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\security\\hash-identifier\\page.tsx"
+    },
+    {
+      "id": "md5-generator",
+      "name": "MD5 Generator",
+      "href": "/tools/security/md5",
+      "category": "security",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\security\\md5\\page.tsx"
+    },
+    {
+      "id": "sha256-generator",
+      "name": "SHA-256 Generator",
+      "href": "/tools/security/sha256",
+      "category": "security",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\security\\sha256\\page.tsx"
+    },
+    {
+      "id": "aes-encryption",
+      "name": "AES Encryption",
+      "href": "/tools/security/aes",
+      "category": "security",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\security\\aes\\page.tsx"
+    },
+    {
+      "id": "rsa-generator",
+      "name": "RSA Key Generator",
+      "href": "/tools/security/rsa-generator",
+      "category": "security",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\security\\rsa-generator\\page.tsx"
+    },
+    {
+      "id": "ssl-checker",
+      "name": "SSL Certificate Checker",
+      "href": "/tools/security/ssl-checker",
+      "category": "security",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\security\\ssl-checker\\page.tsx"
+    },
+    {
+      "id": "htpasswd-generator",
+      "name": "HTPasswd Generator",
+      "href": "/tools/security/htpasswd",
+      "category": "security",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\security\\htpasswd\\page.tsx"
+    },
+    {
+      "id": "csr-generator",
+      "name": "CSR Generator",
+      "href": "/tools/security/csr-generator",
+      "category": "security",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\security\\csr-generator\\page.tsx"
+    },
+    {
+      "id": "color-blindness-simulator",
+      "name": "Color Blindness Simulator",
+      "href": "/tools/color/blindness-simulator",
+      "category": "color",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\color\\blindness-simulator\\page.tsx"
+    },
+    {
+      "id": "color-mixer",
+      "name": "Color Mixer",
+      "href": "/tools/color/mixer",
+      "category": "color",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\color\\mixer\\page.tsx"
+    },
+    {
+      "id": "tailwind-colors",
+      "name": "Tailwind Color Finder",
+      "href": "/tools/color/tailwind-colors",
+      "category": "color",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\color\\tailwind-colors\\page.tsx"
+    },
+    {
+      "id": "color-from-image",
+      "name": "Extract Colors from Image",
+      "href": "/tools/color/from-image",
+      "category": "color",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\color\\from-image\\page.tsx"
+    },
+    {
+      "id": "qr-reader",
+      "name": "QR Code Reader",
+      "href": "/tools/qrcode/reader",
+      "category": "qrcode",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\qrcode\\reader\\page.tsx"
+    },
+    {
+      "id": "barcode-reader",
+      "name": "Barcode Reader",
+      "href": "/tools/qrcode/barcode-reader",
+      "category": "qrcode",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\qrcode\\barcode-reader\\page.tsx"
+    },
+    {
+      "id": "vcard-qr",
+      "name": "vCard QR Generator",
+      "href": "/tools/qrcode/vcard",
+      "category": "qrcode",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\qrcode\\vcard\\page.tsx"
+    },
+    {
+      "id": "scientific-calculator",
+      "name": "Scientific Calculator",
+      "href": "/tools/calc/scientific",
+      "category": "calculator",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\scientific\\page.tsx"
+    },
+    {
+      "id": "length-converter",
+      "name": "Length Converter",
+      "href": "/tools/calc/length",
+      "category": "calculator",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\length\\page.tsx"
+    },
+    {
+      "id": "weight-converter",
+      "name": "Weight Converter",
+      "href": "/tools/calc/weight",
+      "category": "calculator",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\weight\\page.tsx"
+    },
+    {
+      "id": "area-calculator",
+      "name": "Area Calculator",
+      "href": "/tools/calc/area",
+      "category": "calculator",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\area\\page.tsx"
+    },
+    {
+      "id": "volume-calculator",
+      "name": "Volume Calculator",
+      "href": "/tools/calc/volume",
+      "category": "calculator",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\volume\\page.tsx"
+    },
+    {
+      "id": "date-calculator",
+      "name": "Date Calculator",
+      "href": "/tools/calc/date",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\date\\page.tsx"
+    },
+    {
+      "id": "time-calculator",
+      "name": "Time Calculator",
+      "href": "/tools/calc/time",
+      "category": "calculator",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\time\\page.tsx"
+    },
+    {
+      "id": "timezone-converter",
+      "name": "Timezone Converter",
+      "href": "/tools/calc/timezone",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\timezone\\page.tsx"
+    },
+    {
+      "id": "fuel-calculator",
+      "name": "Fuel Cost Calculator",
+      "href": "/tools/calc/fuel",
+      "category": "calculator",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\calc\\fuel\\page.tsx"
+    },
+    {
+      "id": "excel-to-json",
+      "name": "Excel to JSON",
+      "href": "/tools/data/excel-to-json",
+      "category": "data",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\data\\excel-to-json\\page.tsx"
+    },
+    {
+      "id": "json-to-excel",
+      "name": "JSON to Excel",
+      "href": "/tools/data/json-to-excel",
+      "category": "data",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\data\\json-to-excel\\page.tsx"
+    },
+    {
+      "id": "csv-splitter",
+      "name": "CSV Splitter",
+      "href": "/tools/data/csv-splitter",
+      "category": "data",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\data\\csv-splitter\\page.tsx"
+    },
+    {
+      "id": "csv-merger",
+      "name": "CSV Merger",
+      "href": "/tools/data/csv-merger",
+      "category": "data",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\data\\csv-merger\\page.tsx"
+    },
+    {
+      "id": "twitter-card-generator",
+      "name": "Twitter Card Generator",
+      "href": "/tools/seo/twitter-card",
+      "category": "seo",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\seo\\twitter-card\\page.tsx"
+    },
+    {
+      "id": "serp-preview",
+      "name": "SERP Preview",
+      "href": "/tools/seo/serp-preview",
+      "category": "seo",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\seo\\serp-preview\\page.tsx"
+    },
+    {
+      "id": "schema-generator",
+      "name": "Schema Markup Generator",
+      "href": "/tools/seo/schema-generator",
+      "category": "seo",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\seo\\schema-generator\\page.tsx"
+    },
+    {
+      "id": "instagram-downloader",
+      "name": "Instagram Photo Downloader",
+      "href": "/tools/social/instagram-downloader",
+      "category": "social",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\social\\instagram-downloader\\page.tsx"
+    },
+    {
+      "id": "twitter-image-size",
+      "name": "Twitter Image Resizer",
+      "href": "/tools/social/twitter-resize",
+      "category": "social",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\social\\twitter-resize\\page.tsx"
+    },
+    {
+      "id": "linkedin-banner",
+      "name": "LinkedIn Banner Maker",
+      "href": "/tools/social/linkedin-banner",
+      "category": "social",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\social\\linkedin-banner\\page.tsx"
+    },
+    {
+      "id": "facebook-cover",
+      "name": "Facebook Cover Maker",
+      "href": "/tools/social/facebook-cover",
+      "category": "social",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\social\\facebook-cover\\page.tsx"
+    },
+    {
+      "id": "social-image-sizes",
+      "name": "Social Media Image Sizes",
+      "href": "/tools/social/image-sizes",
+      "category": "social",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\social\\image-sizes\\page.tsx"
+    },
+    {
+      "id": "post-preview",
+      "name": "Social Post Preview",
+      "href": "/tools/social/post-preview",
+      "category": "social",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\social\\post-preview\\page.tsx"
+    },
+    {
+      "id": "ip-lookup",
+      "name": "IP Address Lookup",
+      "href": "/tools/network/ip-lookup",
+      "category": "network",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\network\\ip-lookup\\page.tsx"
+    },
+    {
+      "id": "dns-lookup",
+      "name": "DNS Lookup",
+      "href": "/tools/network/dns-lookup",
+      "category": "network",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\network\\dns-lookup\\page.tsx"
+    },
+    {
+      "id": "whois",
+      "name": "WHOIS Lookup",
+      "href": "/tools/network/whois",
+      "category": "network",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\network\\whois\\page.tsx"
+    },
+    {
+      "id": "port-checker",
+      "name": "Port Checker",
+      "href": "/tools/network/port-checker",
+      "category": "network",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\network\\port-checker\\page.tsx"
+    },
+    {
+      "id": "ping",
+      "name": "Ping Tool",
+      "href": "/tools/network/ping",
+      "category": "network",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\network\\ping\\page.tsx"
+    },
+    {
+      "id": "traceroute",
+      "name": "Traceroute",
+      "href": "/tools/network/traceroute",
+      "category": "network",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\network\\traceroute\\page.tsx"
+    },
+    {
+      "id": "redirect-checker",
+      "name": "Redirect Checker",
+      "href": "/tools/network/redirect-checker",
+      "category": "network",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\network\\redirect-checker\\page.tsx"
+    },
+    {
+      "id": "url-encoder",
+      "name": "URL Encoder/Decoder",
+      "href": "/tools/network/url-encoder",
+      "category": "network",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\network\\url-encoder\\page.tsx"
+    },
+    {
+      "id": "uuid-random",
+      "name": "UUID Generator",
+      "href": "/tools/random/uuid",
+      "category": "random",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\random\\uuid\\page.tsx"
+    },
+    {
+      "id": "fake-data",
+      "name": "Fake Data Generator",
+      "href": "/tools/random/fake-data",
+      "category": "random",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\random\\fake-data\\page.tsx"
+    },
+    {
+      "id": "mock-api",
+      "name": "Mock API Generator",
+      "href": "/tools/random/mock-api",
+      "category": "random",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\random\\mock-api\\page.tsx"
+    },
+    {
+      "id": "headline-analyzer",
+      "name": "Headline Analyzer",
+      "href": "/tools/writing/headline-analyzer",
+      "category": "writing",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\writing\\headline-analyzer\\page.tsx"
+    },
+    {
+      "id": "quote-generator",
+      "name": "Quote Generator",
+      "href": "/tools/writing/quote-generator",
+      "category": "writing",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\writing\\quote-generator\\page.tsx"
+    },
+    {
+      "id": "article-rewriter",
+      "name": "Text Paraphraser",
+      "href": "/tools/writing/paraphraser",
+      "category": "writing",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\writing\\paraphraser\\page.tsx"
+    },
+    {
+      "id": "summarizer",
+      "name": "Text Summarizer",
+      "href": "/tools/writing/summarizer",
+      "category": "writing",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\writing\\summarizer\\page.tsx"
+    },
+    {
+      "id": "plagiarism-checker",
+      "name": "Plagiarism Checker",
+      "href": "/tools/writing/plagiarism",
+      "category": "writing",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\writing\\plagiarism\\page.tsx"
+    },
+    {
+      "id": "audio-converter",
+      "name": "Audio Converter",
+      "href": "/tools/audio/converter",
+      "category": "audio",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\audio\\converter\\page.tsx"
+    },
+    {
+      "id": "audio-trimmer",
+      "name": "Audio Trimmer",
+      "href": "/tools/audio/trimmer",
+      "category": "audio",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\audio\\trimmer\\page.tsx"
+    },
+    {
+      "id": "audio-volume",
+      "name": "Volume Changer",
+      "href": "/tools/audio/volume",
+      "category": "audio",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\audio\\volume\\page.tsx"
+    },
+    {
+      "id": "audio-merger",
+      "name": "Audio Merger",
+      "href": "/tools/audio/merger",
+      "category": "audio",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\audio\\merger\\page.tsx"
+    },
+    {
+      "id": "audio-speed",
+      "name": "Audio Speed Changer",
+      "href": "/tools/audio/speed",
+      "category": "audio",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\audio\\speed\\page.tsx"
+    },
+    {
+      "id": "mp3-metadata",
+      "name": "MP3 Tag Editor",
+      "href": "/tools/audio/mp3-metadata",
+      "category": "audio",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\audio\\mp3-metadata\\page.tsx"
+    },
+    {
+      "id": "video-compressor",
+      "name": "Video Compressor",
+      "href": "/tools/video/compressor",
+      "category": "video",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\video\\compressor\\page.tsx"
+    },
+    {
+      "id": "video-converter",
+      "name": "Video Converter",
+      "href": "/tools/video/converter",
+      "category": "video",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\video\\converter\\page.tsx"
+    },
+    {
+      "id": "video-to-gif",
+      "name": "Video to GIF",
+      "href": "/tools/video/to-gif",
+      "category": "video",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\video\\to-gif\\page.tsx"
+    },
+    {
+      "id": "video-trimmer",
+      "name": "Video Trimmer",
+      "href": "/tools/video/trimmer",
+      "category": "video",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\video\\trimmer\\page.tsx"
+    },
+    {
+      "id": "video-metadata",
+      "name": "Video Metadata Viewer",
+      "href": "/tools/video/metadata",
+      "category": "video",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\video\\metadata\\page.tsx"
+    },
+    {
+      "id": "file-renamer",
+      "name": "Bulk File Renamer",
+      "href": "/tools/file/renamer",
+      "category": "file",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\file\\renamer\\page.tsx"
+    },
+    {
+      "id": "file-splitter",
+      "name": "File Splitter",
+      "href": "/tools/file/splitter",
+      "category": "file",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\file\\splitter\\page.tsx"
+    },
+    {
+      "id": "file-combiner",
+      "name": "File Combiner",
+      "href": "/tools/file/combiner",
+      "category": "file",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\file\\combiner\\page.tsx"
+    },
+    {
+      "id": "file-size",
+      "name": "File Size Converter",
+      "href": "/tools/file/size",
+      "category": "file",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\file\\size\\page.tsx"
+    },
+    {
+      "id": "file-size-analyzer",
+      "name": "File Size Analyzer",
+      "href": "/tools/file/size-analyzer",
+      "category": "file",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\file\\size-analyzer\\page.tsx"
+    },
+    {
+      "id": "file-comparer",
+      "name": "File Comparer",
+      "href": "/tools/file/comparer",
+      "category": "file",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\file\\comparer\\page.tsx"
+    },
+    {
+      "id": "timestamp-converter",
+      "name": "Timestamp Converter",
+      "href": "/tools/datetime/timestamp",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\datetime\\timestamp\\page.tsx"
+    },
+    {
+      "id": "date-calculator",
+      "name": "Date Calculator",
+      "href": "/tools/datetime/calculator",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\datetime\\calculator\\page.tsx"
+    },
+    {
+      "id": "timezone-converter",
+      "name": "Timezone Converter",
+      "href": "/tools/datetime/timezone",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\datetime\\timezone\\page.tsx"
+    },
+    {
+      "id": "age-calculator",
+      "name": "Age Calculator",
+      "href": "/tools/datetime/age",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\datetime\\age\\page.tsx"
+    },
+    {
+      "id": "countdown-timer",
+      "name": "Countdown Timer",
+      "href": "/tools/datetime/countdown",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\datetime\\countdown\\page.tsx"
+    },
+    {
+      "id": "stopwatch",
+      "name": "Stopwatch",
+      "href": "/tools/datetime/stopwatch",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\datetime\\stopwatch\\page.tsx"
+    },
+    {
+      "id": "cron-parser",
+      "name": "Cron Expression Parser",
+      "href": "/tools/datetime/cron",
+      "category": "datetime",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\datetime\\cron\\page.tsx"
+    },
+    {
+      "id": "base64-encoder",
+      "name": "Base64 Encoder/Decoder",
+      "href": "/tools/encoding/base64",
+      "category": "encoding",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\encoding\\base64\\page.tsx"
+    },
+    {
+      "id": "url-encoder-encoding",
+      "name": "URL Encoder",
+      "href": "/tools/encoding/url",
+      "category": "encoding",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\encoding\\url\\page.tsx"
+    },
+    {
+      "id": "html-encoder",
+      "name": "HTML Encoder/Decoder",
+      "href": "/tools/encoding/html",
+      "category": "encoding",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\encoding\\html\\page.tsx"
+    },
+    {
+      "id": "hex-converter",
+      "name": "Hex Converter",
+      "href": "/tools/encoding/hex",
+      "category": "encoding",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\encoding\\hex\\page.tsx"
+    },
+    {
+      "id": "ascii-converter",
+      "name": "ASCII Converter",
+      "href": "/tools/encoding/ascii",
+      "category": "encoding",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\encoding\\ascii\\page.tsx"
+    },
+    {
+      "id": "unicode-converter",
+      "name": "Unicode Converter",
+      "href": "/tools/encoding/unicode",
+      "category": "encoding",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\encoding\\unicode\\page.tsx"
+    },
+    {
+      "id": "jwt-decoder",
+      "name": "JWT Decoder",
+      "href": "/tools/encoding/jwt",
+      "category": "encoding",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\encoding\\jwt\\page.tsx"
+    },
+    {
+      "id": "todo-generator",
+      "name": "Todo List Generator",
+      "href": "/tools/productivity/todo",
+      "category": "productivity",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\productivity\\todo\\page.tsx"
+    },
+    {
+      "id": "note-taker",
+      "name": "Quick Note Taker",
+      "href": "/tools/productivity/notes",
+      "category": "productivity",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\productivity\\notes\\page.tsx"
+    },
+    {
+      "id": "pomodoro-timer",
+      "name": "Pomodoro Timer",
+      "href": "/tools/productivity/pomodoro",
+      "category": "productivity",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\productivity\\pomodoro\\page.tsx"
+    },
+    {
+      "id": "password-generator-prod",
+      "name": "Password Generator",
+      "href": "/tools/productivity/password-generator",
+      "category": "productivity",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\productivity\\password-generator\\page.tsx"
+    },
+    {
+      "id": "meeting-planner",
+      "name": "Meeting Time Finder",
+      "href": "/tools/productivity/meeting-planner",
+      "category": "productivity",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\productivity\\meeting-planner\\page.tsx"
+    },
+    {
+      "id": "expense-tracker",
+      "name": "Expense Tracker",
+      "href": "/tools/productivity/expense-tracker",
+      "category": "productivity",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\productivity\\expense-tracker\\page.tsx"
+    },
+    {
+      "id": "flashcard-generator",
+      "name": "Flashcard Generator",
+      "href": "/tools/education/flashcards",
+      "category": "education",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\education\\flashcards\\page.tsx"
+    },
+    {
+      "id": "quiz-generator",
+      "name": "Quiz Generator",
+      "href": "/tools/education/quiz",
+      "category": "education",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\education\\quiz\\page.tsx"
+    },
+    {
+      "id": "citation-generator",
+      "name": "Citation Generator",
+      "href": "/tools/education/citations",
+      "category": "education",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\education\\citations\\page.tsx"
+    },
+    {
+      "id": "gpa-calculator",
+      "name": "GPA Calculator",
+      "href": "/tools/education/gpa",
+      "category": "education",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\education\\gpa\\page.tsx"
+    },
+    {
+      "id": "word-counter-edu",
+      "name": "Word Counter",
+      "href": "/tools/education/word-counter",
+      "category": "education",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\education\\word-counter\\page.tsx"
+    },
+    {
+      "id": "currency-converter",
+      "name": "Currency Converter",
+      "href": "/tools/finance/currency",
+      "category": "finance",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\finance\\currency\\page.tsx"
+    },
+    {
+      "id": "tip-calculator",
+      "name": "Tip Calculator",
+      "href": "/tools/finance/tip",
+      "category": "finance",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\finance\\tip\\page.tsx"
+    },
+    {
+      "id": "loan-calculator",
+      "name": "Loan Calculator",
+      "href": "/tools/finance/loan",
+      "category": "finance",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\finance\\loan\\page.tsx"
+    },
+    {
+      "id": "mortgage-calculator",
+      "name": "Mortgage Calculator",
+      "href": "/tools/finance/mortgage",
+      "category": "finance",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\finance\\mortgage\\page.tsx"
+    },
+    {
+      "id": "investment-calculator",
+      "name": "Investment Calculator",
+      "href": "/tools/finance/investment",
+      "category": "finance",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\finance\\investment\\page.tsx"
+    },
+    {
+      "id": "tax-calculator",
+      "name": "Tax Calculator",
+      "href": "/tools/finance/tax",
+      "category": "finance",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\finance\\tax\\page.tsx"
+    },
+    {
+      "id": "bmi-calculator",
+      "name": "BMI Calculator",
+      "href": "/tools/health/bmi",
+      "category": "health",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\health\\bmi\\page.tsx"
+    },
+    {
+      "id": "calorie-calculator",
+      "name": "Calorie Calculator",
+      "href": "/tools/health/calories",
+      "category": "health",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\health\\calories\\page.tsx"
+    },
+    {
+      "id": "body-fat-calculator",
+      "name": "Body Fat Calculator",
+      "href": "/tools/health/body-fat",
+      "category": "health",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\health\\body-fat\\page.tsx"
+    },
+    {
+      "id": "water-intake",
+      "name": "Water Intake Calculator",
+      "href": "/tools/health/water",
+      "category": "health",
+      "needsBackend": true,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\health\\water\\page.tsx"
+    },
+    {
+      "id": "pregnancy-calculator",
+      "name": "Pregnancy Calculator",
+      "href": "/tools/health/pregnancy",
+      "category": "health",
+      "needsBackend": false,
+      "filePath": "D:\\code\\personal\\top-tools\\app\\tools\\health\\pregnancy\\page.tsx"
+    }
+  ],
+  "toolsNeedingBackend": [
+    {
+      "id": "image-background-remover",
+      "name": "Background Remover",
+      "category": "image",
+      "endpoint": "/api/image/image-background-remover"
+    },
+    {
+      "id": "aes-encryption",
+      "name": "AES Encryption",
+      "category": "security",
+      "endpoint": "/api/security/aes-encryption"
+    },
+    {
+      "id": "rsa-generator",
+      "name": "RSA Key Generator",
+      "category": "security",
+      "endpoint": "/api/security/rsa-generator"
+    },
+    {
+      "id": "ssl-checker",
+      "name": "SSL Certificate Checker",
+      "category": "security",
+      "endpoint": "/api/security/ssl-checker"
+    },
+    {
+      "id": "tailwind-colors",
+      "name": "Tailwind Color Finder",
+      "category": "color",
+      "endpoint": "/api/color/tailwind-colors"
+    },
+    {
+      "id": "csv-splitter",
+      "name": "CSV Splitter",
+      "category": "data",
+      "endpoint": "/api/data/csv-splitter"
+    },
+    {
+      "id": "csv-merger",
+      "name": "CSV Merger",
+      "category": "data",
+      "endpoint": "/api/data/csv-merger"
+    },
+    {
+      "id": "dns-lookup",
+      "name": "DNS Lookup",
+      "category": "network",
+      "endpoint": "/api/network/dns-lookup"
+    },
+    {
+      "id": "whois",
+      "name": "WHOIS Lookup",
+      "category": "network",
+      "endpoint": "/api/network/whois"
+    },
+    {
+      "id": "redirect-checker",
+      "name": "Redirect Checker",
+      "category": "network",
+      "endpoint": "/api/network/redirect-checker"
+    },
+    {
+      "id": "fake-data",
+      "name": "Fake Data Generator",
+      "category": "random",
+      "endpoint": "/api/random/fake-data"
+    },
+    {
+      "id": "audio-merger",
+      "name": "Audio Merger",
+      "category": "audio",
+      "endpoint": "/api/audio/audio-merger"
+    },
+    {
+      "id": "video-compressor",
+      "name": "Video Compressor",
+      "category": "video",
+      "endpoint": "/api/video/video-compressor"
+    },
+    {
+      "id": "file-splitter",
+      "name": "File Splitter",
+      "category": "file",
+      "endpoint": "/api/file/file-splitter"
+    },
+    {
+      "id": "tip-calculator",
+      "name": "Tip Calculator",
+      "category": "finance",
+      "endpoint": "/api/finance/tip-calculator"
+    },
+    {
+      "id": "calorie-calculator",
+      "name": "Calorie Calculator",
+      "category": "health",
+      "endpoint": "/api/health/calorie-calculator"
+    },
+    {
+      "id": "water-intake",
+      "name": "Water Intake Calculator",
+      "category": "health",
+      "endpoint": "/api/health/water-intake"
+    }
+  ]
+}

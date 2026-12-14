@@ -2,8 +2,6 @@
 
 A collection of free online tools for images, PDFs, text, developers and more, built with Next.js. Most tools run entirely in the browser, so your files do not leave your device.
 
-**Live:** https://toptools-omega.vercel.app
-
 Backend API: [toptool-api](https://github.com/fabwaseem/toptool-api)
 
 ## Features

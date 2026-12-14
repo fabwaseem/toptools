@@ -1,75 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TopTools
 
-## Getting Started
+A collection of free online tools for images, PDFs, text, developers and more, built with Next.js. Most tools run entirely in the browser, so your files do not leave your device.
 
-First, run the development server:
+Backend API: [toptool-api](https://github.com/fabwaseem/toptool-api)
+
+## Features
+
+- More than 200 tools, organised by category: image, PDF, text, developer, security, color, QR code, calculators, data, SEO, network, audio, video, file and more
+- Client-side processing for most tools (image editing, PDF merge and split, text and developer utilities)
+- Server-assisted tools for PDF password protect/unlock, image compression and a few network lookups, through the API
+- Category and tool pages with per-tool SEO metadata, sitemap and robots
+- Accounts via Better Auth, favourites and usage tracking
+- Installable PWA with an offline indicator
+
+## Tech stack
+
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Radix UI, TanStack Query, Better Auth client, pdf-lib, pdf.js, zod.
+
+## Quick start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local    # or create it with the variables below
+npm run dev                   # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The tool catalogue (categories, names, usage counts, favourites) is served by the API, so run [toptool-api](https://github.com/fabwaseem/toptool-api) locally on port 3001, or point `NEXT_PUBLIC_API_URL` at a deployed instance.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Other scripts: `npm run build`, `npm run lint`, `npm run check-types`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Environment variables
 
-## Learn More
+| Variable | Purpose |
+| --- | --- |
+| `NEXT_PUBLIC_API_URL` | Base URL of the TopTools API (defaults to `http://localhost:3001`) |
 
-To learn more about Next.js, take a look at the following resources:
+## Adding a tool
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Tools are standalone client components under `components/tools/<category>/` and are registered by slug in `lib/tool-registry.tsx`. The dynamic route `app/tools/[category]/[slug]` renders the header, SEO schema and the component. See [`components/tools/README.md`](components/tools/README.md).
 
 ## Deployment
 
-### Railway
+Any Next.js host works (`railway.json` and `nixpacks.toml` are included for Railway). Set `NEXT_PUBLIC_API_URL` to the deployed API.
 
-This project is configured for deployment on Railway. See [RAILWAY.md](./RAILWAY.md) for detailed deployment instructions.
+## License
 
-Quick steps:
-1. Create a Railway project and connect your GitHub repo
-2. Set environment variables (`NEXT_PUBLIC_API_URL` pointing to your backend)
-3. Deploy!
+[MIT](LICENSE)
 
-Railway will automatically:
-- Install dependencies
-- Build the Next.js application
-- Start the production server
-
-### Other Platforms
-
-The application can be deployed to any platform that supports Next.js:
-
-1. Set `NEXT_PUBLIC_API_URL` environment variable to your backend API URL
-2. Run `npm ci && npm run build`
-3. Start with `npm run start`
-
-### Environment Variables
-
-Create a `.env.local` file for local development:
-
-```env
-NEXT_PUBLIC_API_URL=http://localhost:3001
-```
-
-For production, set:
-- `NEXT_PUBLIC_API_URL` - Your backend API URL (e.g., `https://api.toptools.dev`)
-- `NODE_ENV=production` - Set automatically on most platforms
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Built by [Waseem Anjum](https://fabwaseem.com).
